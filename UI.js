@@ -662,7 +662,7 @@ async function getWeather(targetCity = null) {
 
     if (!rawCity) {
         weatherDiv.className = "plain-card";
-        weatherDiv.innerHTML = `<p class="error-message">日本の都市・都道府県名を入力してください（例: Tokyo、香川）</p>`;
+        weatherDiv.innerHTML = `<p class="error-message">日本の都市・都道府県名を入力・選択してください</p>`;
         return;
     }
 
